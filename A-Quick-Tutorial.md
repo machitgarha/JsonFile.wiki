@@ -11,7 +11,7 @@ use MAChitgarha\Component\JSONFile;
 $jsonFile = new JSONFile(__DIR__ . "/composer.json");
 ```
 
-Good, everything is ready. You can now make operations using `JSON` class methods. For more information, see the `JSON`'s GitHub wiki [here](https://github.com/MAChitgarha/JSON/wiki).
+Good, everything is ready. You can now make operations. For more information, see the `JSON`'s GitHub wiki [here](https://github.com/MAChitgarha/JSON/wiki).
 
 For example, let's change the name and type of our app:
 
@@ -20,7 +20,7 @@ $jsonFile->set("name", "you/cool-app");
 $jsonFile->set("type", "special-type");
 ```
 
-Now, we're in the last step, saving the file:
+OK, we're in the last step, saving the file:
 
 ```php
 $jsonFile->save();
