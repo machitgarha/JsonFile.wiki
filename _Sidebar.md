@@ -2,3 +2,8 @@
     - [[Introduction]]
     - [[Installing]]
     - [[A Quick Tutorial]]
+1. [[Guide]]
+    - [[Creating Instances]]
+    - [[Handling Data]]
+    - [[Saving Changes]]
+    - [[Getting File Information]]
