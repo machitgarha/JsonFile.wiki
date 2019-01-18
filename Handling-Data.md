@@ -2,7 +2,7 @@ Because `JSONFile` class extends [`JSON`](https://github.com/MAChitgarha/JSON), 
 
 However, the following list is what you should know to handle your data, and we try to update it as soon as possible:
 
-1. [[Getting your Data]]
-1. [[Setting and Getting Elements]]
-1. [[Iterating and Counting Countable Elements]]
-1. [[Replacing Data with a New One]]
+1. [Getting Your Data](https://github.com/MAChitgarha/JSON/wiki/Getting-Your-Data)
+1. [Setting and Getting Elements](https://github.com/MAChitgarha/JSON/wiki/Setting-and-Getting-Elements)
+1. [Iterating and Counting Countable Elements](https://github.com/MAChitgarha/JSON/wiki/Iterating-and-Counting-Countable-Elements)
+1. [Replacing Data with a New One](https://github.com/MAChitgarha/JSON/wiki/Replacing-Data-with-a-New-One)
