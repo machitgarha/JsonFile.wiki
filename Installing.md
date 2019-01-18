@@ -1,0 +1,1 @@
+The project will be added to Packagist and will be available to be installed via Composer when version `0.2.0` released.
