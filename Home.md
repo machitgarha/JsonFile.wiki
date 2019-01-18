@@ -6,3 +6,8 @@ This wiki covers almost everything you need to use this project. You can always 
     - [[Introduction]]
     - [[Installing]]
     - [[A Quick Tutorial]]
+1. [[Guide]]
+    - [[Creating Instances]]
+    - [[Handling Data]]
+    - [[Saving Changes]]
+    - [[Getting File Information]]
