@@ -1,4 +1,4 @@
 1. [[Getting Started]]
-    - [[Introdution]]
+    - [[Introduction]]
     - [[Installing]]
     - [[A Quick Tutorial]]
