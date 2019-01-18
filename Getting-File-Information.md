@@ -13,5 +13,5 @@ $jsonFile->getFilename();
 You can also get the file path in a clear format:
 
 ```php
-$jsonFile->getFilePath();
+$jsonFile->getFilePath(); // E.g., "composer.json"
 ```
